@@ -1,9 +1,9 @@
-const DAY_MS = 86_400_000;
-
 /**
- * When an annual pass bought at `purchase` expires.
- * PLANTED BUG (bomb 4): a year is not always 365 days.
+ * When an annual pass bought at `purchase` expires: the same calendar day
+ * one year later (a year is not always 365 days).
  */
 export function annualExpiry(purchase) {
-  return new Date(purchase.getTime() + 365 * DAY_MS);
+  const expiry = new Date(purchase.getTime());
+  expiry.setUTCFullYear(expiry.getUTCFullYear() + 1);
+  return expiry;
 }
