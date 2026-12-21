@@ -1,4 +1,49 @@
 {
-  "rules": [],
-  "issues": []
+  "rules": [
+    {
+      "id": "time-bomb",
+      "name": "Time bomb",
+      "description": "A test that passes today fails from a fixed instant in the future. Found by Postdated.",
+      "engineId": "postdated",
+      "cleanCodeAttribute": "LOGICAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-01T00:00:00Z (1 test). Postdated bomb bc67cf6",
+        "filePath": "src/renew.js",
+        "textRange": {
+          "startLine": 9
+        }
+      }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-01T18:00:00Z (1 test). Postdated bomb b9a91d1",
+        "filePath": "test/visits.test.js",
+        "textRange": {
+          "startLine": 8
+        }
+      }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-14T09:30:00Z (1 test). Postdated bomb bdeb118",
+        "filePath": "test/pass.test.js",
+        "textRange": {
+          "startLine": 7
+        }
+      }
+    }
+  ]
 }
