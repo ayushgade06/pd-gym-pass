@@ -34,6 +34,36 @@
           "startLine": 9
         }
       }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-14T09:30:00Z (1 test). Postdated bomb bdeb118",
+        "filePath": "test/pass.test.js",
+        "textRange": {
+          "startLine": 8
+        }
+      }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-03-27T01:00:00Z (1 test). Postdated bomb b4e873c",
+        "filePath": "src/classes.js",
+        "textRange": {
+          "startLine": 8
+        }
+      }
+    },
+    {
+      "ruleId": "time-bomb",
+      "primaryLocation": {
+        "message": "Time bomb: fails from 2027-10-30T01:00:00Z (1 test). Postdated bomb b0fbb21",
+        "filePath": "src/classes.js",
+        "textRange": {
+          "startLine": 8
+        }
+      }
     }
   ]
 }
